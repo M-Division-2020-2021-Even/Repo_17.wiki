@@ -1,3 +1,12 @@
 Welcome to the Repo_17 wiki!
 # TEAM 17
+## TEAM MEMBERS
+
+### ANUP KOTUR
+
+### S.CHANDU
+
+### TEJAS MARIYAPPAGOUDER
+
+### ROHIT REDDY
 
